@@ -1,0 +1,168 @@
+{
+  "tyre_age_rule": {
+    "kind": "tyre_age_rule",
+    "features": [
+      "tyre_age",
+      "compound"
+    ],
+    "class_weight": null,
+    "params": {},
+    "threshold": 0.0,
+    "rule_thresholds": {
+      "HARD": 15.0,
+      "MEDIUM": 14.0,
+      "SOFT": 13.0
+    },
+    "threshold_70": 1.5
+  },
+  "logreg__tyre_only": {
+    "kind": "logreg",
+    "feature_set": "tyre_only",
+    "features": [
+      "tyre_age",
+      "compound"
+    ],
+    "class_weight": null,
+    "params": {
+      "C": 0.1
+    },
+    "threshold": 0.142187223497295,
+    "threshold_70": 0.11833271730481276
+  },
+  "logreg__full": {
+    "kind": "logreg",
+    "feature_set": "full",
+    "features": [
+      "tyre_age",
+      "compound",
+      "last_lap_time",
+      "recent_pace_mean",
+      "pace_trend",
+      "stint_pace_delta",
+      "lap",
+      "laps_remaining",
+      "race_progress",
+      "position",
+      "pit_count",
+      "track_temp",
+      "track_status",
+      "circuit"
+    ],
+    "class_weight": null,
+    "params": {
+      "C": 0.01
+    },
+    "threshold": 0.2368351791895991,
+    "threshold_70": 0.1243925762481625
+  },
+  "logreg__full_competitor": {
+    "kind": "logreg",
+    "feature_set": "full_competitor",
+    "features": [
+      "tyre_age",
+      "compound",
+      "last_lap_time",
+      "recent_pace_mean",
+      "pace_trend",
+      "stint_pace_delta",
+      "lap",
+      "laps_remaining",
+      "race_progress",
+      "position",
+      "pit_count",
+      "track_temp",
+      "track_status",
+      "circuit",
+      "team",
+      "gap_ahead",
+      "gap_behind",
+      "ahead_pitted_recently",
+      "behind_pitted_recently",
+      "field_stops_last2"
+    ],
+    "class_weight": null,
+    "params": {
+      "C": 0.01
+    },
+    "threshold": 0.2038143614159487,
+    "threshold_70": 0.12636753789358737
+  },
+  "gbdt__tyre_only": {
+    "kind": "gbdt",
+    "feature_set": "tyre_only",
+    "features": [
+      "tyre_age",
+      "compound"
+    ],
+    "class_weight": null,
+    "params": {
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50
+    },
+    "threshold": 0.17775003451815807,
+    "threshold_70": 0.11975108042503795
+  },
+  "gbdt__full": {
+    "kind": "gbdt",
+    "feature_set": "full",
+    "features": [
+      "tyre_age",
+      "compound",
+      "last_lap_time",
+      "recent_pace_mean",
+      "pace_trend",
+      "stint_pace_delta",
+      "lap",
+      "laps_remaining",
+      "race_progress",
+      "position",
+      "pit_count",
+      "track_temp",
+      "track_status",
+      "circuit"
+    ],
+    "class_weight": "balanced",
+    "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 50
+    },
+    "threshold": 0.7570220708423888,
+    "threshold_70": 0.4268956479336059
+  },
+  "gbdt__full_competitor": {
+    "kind": "gbdt",
+    "feature_set": "full_competitor",
+    "features": [
+      "tyre_age",
+      "compound",
+      "last_lap_time",
+      "recent_pace_mean",
+      "pace_trend",
+      "stint_pace_delta",
+      "lap",
+      "laps_remaining",
+      "race_progress",
+      "position",
+      "pit_count",
+      "track_temp",
+      "track_status",
+      "circuit",
+      "team",
+      "gap_ahead",
+      "gap_behind",
+      "ahead_pitted_recently",
+      "behind_pitted_recently",
+      "field_stops_last2"
+    ],
+    "class_weight": "balanced",
+    "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50
+    },
+    "threshold": 0.8006380079261285,
+    "threshold_70": 0.5317051357108624
+  }
+}
