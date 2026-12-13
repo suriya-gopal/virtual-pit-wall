@@ -1,0 +1,19 @@
+# data (never commit)
+data/*
+!data/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# notebooks
+.ipynb_checkpoints/
+
+# os / editors
+.DS_Store
+.vscode/
+.idea/
+
